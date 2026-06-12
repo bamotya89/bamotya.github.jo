@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>烏骨鶏の数</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "ヒラギノ角ゴ ProN", "Hiragino Kaku Gothic ProN", "メイリオ", Meiryo, sans-serif;
+      background-color: #f7f7f7;
+      color: #5f5d60;
+    }
+
+    .wrapper {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: normal;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #b3aeb5;
+      font-size: 14px;
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      flex: 1 1 180px;
+      background-color: #fff;
+      border-radius: 8px;
+      padding: 28px 16px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .card .label {
+      font-size: 16px;
+      margin-bottom: 12px;
+    }
+
+    .card .count {
+      font-size: 48px;
+      font-weight: bold;
+      color: #5dca88;
+      line-height: 1;
+    }
+
+    .card .unit {
+      font-size: 16px;
+      color: #b3aeb5;
+      margin-left: 4px;
+    }
+
+    .total {
+      margin-top: 40px;
+      padding: 24px;
+      background-color: #5dca88;
+      color: #fff;
+      border-radius: 8px;
+      font-size: 20px;
+    }
+
+    .total .count {
+      font-size: 32px;
+      font-weight: bold;
+      margin: 0 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <h1>烏骨鶏の数</h1>
+    <p class="subtitle">2026年6月12日現在</p>
+
+    <div class="cards">
+      <div class="card">
+        <p class="label">オス</p>
+        <p><span class="count">4</span><span class="unit">羽</span></p>
+      </div>
+      <div class="card">
+        <p class="label">メス</p>
+        <p><span class="count">13</span><span class="unit">羽</span></p>
+      </div>
+      <div class="card">
+        <p class="label">ヒヨコ</p>
+        <p><span class="count">7</span><span class="unit">羽</span></p>
+      </div>
+    </div>
+
+    <div class="total">
+      合計<span class="count">24</span>羽
+    </div>
+  </div>
+</body>
+</html>
